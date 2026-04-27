@@ -1,0 +1,1 @@
+# spfx-ai-search-widget
